@@ -10,13 +10,13 @@ Abiotic Factor Crash Fix — Windows setup and configuration · Premium workspac
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://devgjvjthtx.seravox.icu/)** |
+| **Direct link** | **[Link](https://zwyhcqxyovu.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://devgjvjthtx.seravox.icu/)** in your browser
+1. Open **[Link](https://zwyhcqxyovu.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
